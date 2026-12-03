@@ -223,9 +223,4 @@ pipeline {
 | Conteneurisation | Docker *(à venir)* |
 ## Jenkins CI/CD
 
-Test du declenchement automatique du pipeline Jenkins via GitHub Webhook.
----
-
-## 👤 Auteur
-
-**ESPRIT — UP ASI**  
+Test du declenchement automatique via GitHub Webhook.
