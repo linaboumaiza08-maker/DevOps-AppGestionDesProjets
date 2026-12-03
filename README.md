@@ -221,7 +221,9 @@ pipeline {
 | Build frontend | npm / Angular CLI |
 | CI/CD | Jenkins |
 | Conteneurisation | Docker *(à venir)* |
+## Jenkins CI/CD
 
+Test du declenchement automatique du pipeline Jenkins via GitHub Webhook.
 ---
 
 ## 👤 Auteur
